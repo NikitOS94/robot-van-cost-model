@@ -1,0 +1,6 @@
+scenario,vans_only_cpp,vans_only_on_time,naive_robots,naive_vans,naive_cpp,naive_on_time,naive_vs_vans_pct,aware_robots,aware_vans,aware_reserve_vans,aware_cpp,aware_on_time,aware_vs_vans_pct
+breakdowns only,3.06,1.0,23,3,2.948,0.9908,-3.7,25,3,0,2.876,0.9902,-6.0
++ road traffic (vans),3.144,0.9951,23,3,3.002,0.9833,-4.5,25,3,0,2.944,0.9875,-6.3
++ robot access delays,3.207,0.9914,23,3,3.347,0.9578,4.4,29,3,0,3.085,0.9833,-3.8
++ loading waits,3.219,0.9906,23,3,3.714,0.9322,15.4,10,5,0,3.217,0.985,-0.0
++ handover waits and no-shows (full model),3.381,0.9612,23,3,4.153,0.8768,22.8,0,6,0,3.381,0.9612,0.0

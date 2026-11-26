@@ -1,0 +1,4 @@
+policy,robots,vans,reserve_vans,cost_per_parcel_usd,on_time_rate,stranded_parcels_per_day
+vans only,0,6,0,3.381,0.9612,0.0
+naive mixed plan,23,3,0,4.153,0.8768,137.1
+disruption-aware plan,0,6,0,3.381,0.9612,0.0
