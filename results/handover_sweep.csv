@@ -1,0 +1,118 @@
+case,demand_per_hour,throughput_per_hour,courier_accumulation,hub_queue,kerb_queue,robot_accumulation,total_accumulation,robots_up
+handover never binds,20,19.97,4.49,0.0,0.0,9.74,14.24,147.65
+handover never binds,30,29.95,6.78,0.0,0.0,14.74,21.52,147.65
+handover never binds,40,39.93,9.1,0.0,0.0,19.82,28.92,147.65
+handover never binds,50,49.91,11.44,0.0,0.0,25.0,36.44,147.65
+handover never binds,60,59.89,13.81,0.0,0.0,30.28,44.09,147.65
+handover never binds,70,69.87,16.21,0.0,0.0,35.66,51.87,147.65
+handover never binds,80,79.84,18.65,0.0,0.0,41.15,59.8,147.65
+handover never binds,90,89.82,21.11,0.0,0.0,46.76,67.87,147.65
+handover never binds,100,99.79,23.62,0.0,0.0,52.49,76.11,147.65
+handover never binds,110,109.76,26.15,0.0,0.0,58.36,84.52,147.65
+handover never binds,120,119.72,28.73,0.0,0.0,64.38,93.11,147.65
+handover never binds,130,129.68,31.35,0.0,0.0,70.55,101.89,147.65
+handover never binds,140,139.64,34.0,0.0,0.0,76.88,110.88,147.65
+handover never binds,150,149.59,36.7,0.0,0.0,83.4,120.1,147.65
+handover never binds,160,159.54,39.45,0.0,0.0,90.12,129.56,147.65
+handover never binds,170,169.47,42.24,0.0,0.0,97.05,139.29,147.65
+handover never binds,180,179.4,45.08,0.0,0.0,104.22,149.3,147.65
+handover never binds,190,189.31,47.98,0.0,0.0,111.66,159.63,147.65
+handover never binds,200,199.21,50.93,0.0,0.0,119.38,170.31,147.65
+handover never binds,210,209.09,53.94,0.0,0.0,127.44,181.38,147.65
+handover never binds,220,218.95,57.02,0.0,0.0,135.88,192.89,147.65
+handover never binds,230,228.77,60.16,0.0,0.0,144.74,204.9,147.65
+handover never binds,240,231.89,63.37,26.59,0.0,147.64,237.61,147.65
+handover never binds,250,231.9,66.67,72.75,0.0,147.65,287.06,147.65
+handover never binds,260,231.9,70.04,123.23,0.0,147.65,340.92,147.65
+handover never binds,270,231.9,73.51,175.94,0.0,147.65,397.1,147.65
+handover never binds,280,231.9,77.07,230.11,0.0,147.65,454.83,147.65
+handover never binds,290,231.9,80.74,285.27,0.0,147.65,513.66,147.65
+handover never binds,300,231.9,84.53,341.14,0.0,147.65,573.31,147.65
+handover never binds,310,231.9,88.44,397.52,0.0,147.65,633.61,147.65
+handover never binds,320,231.9,92.5,454.27,0.0,147.65,694.42,147.65
+handover never binds,330,231.9,96.72,511.29,0.0,147.65,755.65,147.65
+handover never binds,340,231.9,101.11,568.49,0.0,147.65,817.25,147.65
+handover never binds,350,231.9,105.71,625.79,0.0,147.65,879.15,147.65
+handover never binds,360,231.9,110.55,683.11,0.0,147.65,941.31,147.65
+handover never binds,370,231.9,115.66,740.39,0.0,147.65,1003.69,147.65
+handover never binds,380,231.9,121.1,797.53,0.0,147.65,1066.28,147.65
+handover never binds,390,231.9,126.93,854.46,0.0,147.65,1129.04,147.65
+handover never binds,400,231.9,133.27,911.04,0.0,147.65,1191.96,147.65
+"finite handover, no kerb spillback",20,19.97,4.49,0.0,0.0,9.74,14.24,147.65
+"finite handover, no kerb spillback",30,29.95,6.78,0.0,0.0,14.74,21.52,147.65
+"finite handover, no kerb spillback",40,39.93,9.1,0.0,0.0,19.82,28.92,147.65
+"finite handover, no kerb spillback",50,49.91,11.44,0.0,0.0,25.0,36.44,147.65
+"finite handover, no kerb spillback",60,59.89,13.81,0.0,0.0,30.28,44.09,147.65
+"finite handover, no kerb spillback",70,69.87,16.21,0.0,0.0,35.66,51.87,147.65
+"finite handover, no kerb spillback",80,79.84,18.65,0.0,0.0,41.15,59.8,147.65
+"finite handover, no kerb spillback",90,89.82,21.11,0.0,0.0,46.76,67.87,147.65
+"finite handover, no kerb spillback",100,99.79,23.62,0.0,0.0,52.49,76.11,147.65
+"finite handover, no kerb spillback",110,109.76,26.15,0.0,0.0,58.36,84.52,147.65
+"finite handover, no kerb spillback",120,119.72,28.73,0.0,0.0,64.38,93.11,147.65
+"finite handover, no kerb spillback",130,119.74,31.35,56.35,0.0,64.39,152.09,147.65
+"finite handover, no kerb spillback",140,119.74,34.0,115.68,0.0,64.39,214.07,147.65
+"finite handover, no kerb spillback",150,119.74,36.7,175.89,0.0,64.39,276.99,147.65
+"finite handover, no kerb spillback",160,119.75,39.45,236.58,0.0,64.39,340.42,147.65
+"finite handover, no kerb spillback",170,119.75,42.24,297.55,0.0,64.39,404.18,147.65
+"finite handover, no kerb spillback",180,119.75,45.08,358.71,0.0,64.39,468.18,147.65
+"finite handover, no kerb spillback",190,119.75,47.98,419.98,0.0,64.39,532.35,147.65
+"finite handover, no kerb spillback",200,119.75,50.93,481.34,0.0,64.39,596.66,147.65
+"finite handover, no kerb spillback",210,119.75,53.94,542.73,0.0,64.4,661.07,147.65
+"finite handover, no kerb spillback",220,119.75,57.02,604.15,0.0,64.4,725.56,147.65
+"finite handover, no kerb spillback",230,119.75,60.16,665.58,0.0,64.4,790.13,147.65
+"finite handover, no kerb spillback",240,119.75,63.37,726.98,0.0,64.4,854.75,147.65
+"finite handover, no kerb spillback",250,119.75,66.67,788.35,0.0,64.4,919.41,147.65
+"finite handover, no kerb spillback",260,119.75,70.04,849.69,0.0,64.4,984.13,147.65
+"finite handover, no kerb spillback",270,119.75,73.51,910.96,0.0,64.4,1048.87,147.65
+"finite handover, no kerb spillback",280,119.75,77.07,972.17,0.0,64.4,1113.64,147.65
+"finite handover, no kerb spillback",290,119.75,80.74,1033.31,0.0,64.4,1178.45,147.65
+"finite handover, no kerb spillback",300,119.75,84.53,1094.33,0.0,64.4,1243.26,147.65
+"finite handover, no kerb spillback",310,119.75,88.44,1155.26,0.0,64.4,1308.1,147.65
+"finite handover, no kerb spillback",320,119.75,92.5,1216.08,0.0,64.4,1372.98,147.65
+"finite handover, no kerb spillback",330,119.75,96.72,1276.73,0.0,64.4,1437.85,147.65
+"finite handover, no kerb spillback",340,119.76,101.11,1337.21,0.0,64.4,1502.72,147.65
+"finite handover, no kerb spillback",350,119.76,105.71,1397.52,0.0,64.4,1567.63,147.65
+"finite handover, no kerb spillback",360,119.76,110.55,1457.62,0.0,64.4,1632.56,147.65
+"finite handover, no kerb spillback",370,119.76,115.66,1517.44,0.0,64.4,1697.49,147.65
+"finite handover, no kerb spillback",380,119.76,121.1,1576.93,0.0,64.4,1762.42,147.65
+"finite handover, no kerb spillback",390,119.76,126.93,1636.02,0.0,64.4,1827.35,147.65
+"finite handover, no kerb spillback",400,119.76,133.27,1694.63,0.0,64.4,1892.29,147.65
+finite handover with kerb spillback,20,19.97,4.49,0.0,0.0,9.74,14.24,147.65
+finite handover with kerb spillback,30,29.95,6.78,0.0,0.0,14.74,21.52,147.65
+finite handover with kerb spillback,40,39.93,9.1,0.0,0.0,19.82,28.92,147.65
+finite handover with kerb spillback,50,49.91,11.44,0.0,0.0,25.0,36.44,147.65
+finite handover with kerb spillback,60,59.89,13.81,0.0,0.0,30.28,44.09,147.65
+finite handover with kerb spillback,70,69.87,16.21,0.0,0.0,35.66,51.87,147.65
+finite handover with kerb spillback,80,79.84,18.65,0.0,0.0,41.15,59.8,147.65
+finite handover with kerb spillback,90,89.82,21.11,0.0,0.0,46.76,67.87,147.65
+finite handover with kerb spillback,100,99.79,23.62,0.0,0.0,52.49,76.11,147.65
+finite handover with kerb spillback,110,109.76,26.15,0.0,0.0,58.36,84.52,147.65
+finite handover with kerb spillback,120,119.72,28.73,0.0,0.0,64.38,93.11,147.65
+finite handover with kerb spillback,130,109.57,33.06,68.78,20.11,58.37,160.21,147.65
+finite handover with kerb spillback,140,49.33,132.11,208.11,149.32,25.84,366.05,147.65
+finite handover with kerb spillback,150,25.58,270.03,259.48,199.76,13.12,542.64,147.65
+finite handover with kerb spillback,160,13.53,391.98,282.42,222.52,6.76,681.16,147.65
+finite handover with kerb spillback,170,7.05,501.3,292.6,232.62,3.43,797.32,147.65
+finite handover with kerb spillback,180,3.67,602.06,295.93,235.93,1.74,899.73,147.65
+finite handover with kerb spillback,190,2.09,696.77,295.31,235.31,0.98,993.06,147.65
+finite handover with kerb spillback,200,1.34,787.05,292.56,232.56,0.62,1080.24,147.65
+finite handover with kerb spillback,210,0.93,873.81,288.77,228.77,0.43,1163.02,147.65
+finite handover with kerb spillback,220,0.69,957.64,284.65,224.65,0.32,1242.61,147.65
+finite handover with kerb spillback,230,0.53,1039.03,280.56,220.56,0.25,1319.84,147.65
+finite handover with kerb spillback,240,0.43,1118.47,276.55,216.55,0.2,1395.21,147.65
+finite handover with kerb spillback,250,0.35,1196.36,272.6,212.6,0.16,1469.12,147.65
+finite handover with kerb spillback,260,0.3,1273.05,268.7,208.7,0.14,1541.89,147.65
+finite handover with kerb spillback,270,0.26,1348.71,264.87,204.87,0.12,1613.7,147.65
+finite handover with kerb spillback,280,0.23,1423.53,261.09,201.09,0.1,1684.73,147.65
+finite handover with kerb spillback,290,0.2,1497.65,257.39,197.39,0.09,1755.13,147.65
+finite handover with kerb spillback,300,0.18,1571.13,253.72,193.72,0.08,1824.94,147.65
+finite handover with kerb spillback,310,0.16,1644.13,250.09,190.09,0.08,1894.3,147.65
+finite handover with kerb spillback,320,0.15,1716.65,246.54,186.54,0.07,1963.26,147.65
+finite handover with kerb spillback,330,0.14,1788.77,243.02,183.02,0.06,2031.86,147.65
+finite handover with kerb spillback,340,0.13,1860.52,239.54,179.54,0.06,2100.12,147.65
+finite handover with kerb spillback,350,0.12,1931.96,236.13,176.13,0.06,2168.14,147.65
+finite handover with kerb spillback,360,0.11,2003.13,232.76,172.76,0.05,2235.94,147.65
+finite handover with kerb spillback,370,0.11,2074.02,229.42,169.42,0.05,2303.48,147.65
+finite handover with kerb spillback,380,0.1,2144.68,226.1,166.1,0.05,2370.83,147.65
+finite handover with kerb spillback,390,0.1,2215.1,222.84,162.84,0.04,2437.99,147.65
+finite handover with kerb spillback,400,0.09,2285.32,219.61,159.61,0.04,2504.97,147.65

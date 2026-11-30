@@ -102,6 +102,46 @@ picture, run the sweep on `Params().breakdowns_only()`.
 
 ![Break-even maps](results/breakeven.png)
 
+## Prototype extension: two layers coupled by a handover queue
+
+`vrcm/handover.py` is a first step from one delivery zone to a network-level
+view of logistics run by chains of people and machines. Two layers are coupled
+at a hub:
+
+* a **courier layer** (people with vans or bikes) carries parcels to the hub;
+  its speed falls with the number of parcels in transit, as in a
+  macroscopic fundamental diagram (MFD);
+* a **robot layer** carries parcels from the hub to recipients; robots break
+  down at the calibrated pilot rate and slow down as sidewalk accumulation grows;
+* the **handover** is a queue served by a few loading slots, and only when an
+  idle working robot is available. When the queue overflows the hub buffer,
+  waiting vans stand on the kerb: they add to the courier layer's accumulation
+  and block access to the loading slots (spillback).
+
+`python run_handover.py` sweeps demand for three cases (under a minute) and
+writes `results/handover_sweep.csv` and `results/handover.png`.
+
+![Handover prototype](results/handover.png)
+
+With illustrative parameters:
+
+* if the handover never binds, the network delivers up to about 230 parcels/h
+  (the robot fleet limit);
+* with four loading slots, throughput is capped at the handover capacity
+  (120 parcels/h) even though both the road and the robot fleet could carry more;
+* with kerb spillback, throughput does not just plateau: once demand passes the
+  handover capacity, the kerb queue blocks the slots and slows the courier
+  layer, and delivered parcels fall sharply (110/h at a demand of 130/h, about
+  26/h at 150/h). The network-level production curve rises, peaks and collapses.
+
+At the calibrated failure rate breakdowns barely move these curves over one
+shift; the handover, not the vehicles, sets the limit here. This is a
+stylised fluid model: the collapse to near zero comes from treating the kerb
+queue as total blocking. The research questions it points to are whether real
+multi-layer delivery networks have well-defined production curves, whether
+handover capacity bounds them, and whether metering flows into the hub
+(perimeter-style control) can keep the system below the collapse point.
+
 ## Run
 
 ```bash
