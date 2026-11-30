@@ -45,7 +45,7 @@ class Params:
     # "free-flow" pilot rates; these delays come on top of them. Van rates above
     # are long-run averages that already include typical traffic, so for vans
     # only the day-to-day variation is modelled.
-    #   Robot access: kerbs, pedestrian crossings, building entrances, lifts.
+    #   Robot access: curbs, pedestrian crossings, building entrances, lifts.
     robot_access_delay_min: float = 4.0     # mean extra minutes per robot trip
     robot_access_cv: float = 0.5            # day-to-day variation, shared by the fleet
     #   Waiting to be loaded at the hub or mother van.

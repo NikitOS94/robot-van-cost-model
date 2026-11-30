@@ -17,9 +17,9 @@ Layers
 Handover
 --------
 Parcels arriving at the hub join a queue served by a fixed number of handover
-slots (loading bays, kerb spaces). Each slot transfers parcels at a fixed rate,
+slots (loading bays, curb spaces). Each slot transfers parcels at a fixed rate,
 and only when an idle, working robot is available. When the queue exceeds the
-hub buffer, the excess waits on the kerb and adds to the courier layer's
+hub buffer, the excess waits on the curb and adds to the courier layer's
 effective accumulation (spillback): congestion at the handover feeds back into
 the road layer.
 
@@ -40,11 +40,11 @@ class HandoverParams:
     courier_trip_km: float = 4.0         # depot -> hub
     courier_jam_accumulation: float = 400.0  # parcels in transit at which the layer jams
     # Handover hub
-    handover_slots: int = 4              # loading bays / kerb spaces
+    handover_slots: int = 4              # loading bays / curb spaces
     parcels_per_slot_min: float = 0.5    # transfer rate per slot (parcels/min)
     hub_buffer: float = 60.0             # parcels the hub can hold off-street
-    spillback_weight: float = 1.0        # kerb queue counted as courier accumulation
-    kerb_blocking_scale: float = 150.0   # kerb queue at which double-parked vans block all slots
+    spillback_weight: float = 1.0        # curb queue counted as courier accumulation
+    curb_blocking_scale: float = 150.0   # curb queue at which double-parked vans block all slots
     # Robot layer
     robots: int = 150
     robot_free_speed_kmh: float = 5.0
@@ -75,7 +75,7 @@ def simulate(p: HandoverParams, demand_per_hour: float):
     rng = np.random.default_rng(p.seed)
     dt = 1.0  # minute
     n_c = 0.0          # parcels in the courier layer
-    queue = 0.0        # parcels waiting at the hub (buffer + kerb)
+    queue = 0.0        # parcels waiting at the hub (buffer + curb)
     up = p.robots      # working robots
     busy = 0.0         # robots on a round trip
     down_clock = []    # remaining repair minutes of failed robots
@@ -94,9 +94,9 @@ def simulate(p: HandoverParams, demand_per_hour: float):
         down_clock = [c for c in down_clock if c > 0]
         up += repaired
 
-        # Courier layer: effective accumulation includes the kerb queue.
-        kerb = max(0.0, queue - p.hub_buffer)
-        n_eff = n_c + p.spillback_weight * kerb
+        # Courier layer: effective accumulation includes the curb queue.
+        curb = max(0.0, queue - p.hub_buffer)
+        n_eff = n_c + p.spillback_weight * curb
         v_c = _speed(p.courier_free_speed_kmh, n_eff, p.courier_jam_accumulation)
         out_c = min(n_c, n_c * v_c / 60.0 / p.courier_trip_km * dt)
         n_c += demand_per_hour / 60.0 * dt - out_c
@@ -111,21 +111,21 @@ def simulate(p: HandoverParams, demand_per_hour: float):
         idle = max(0.0, up - busy)
 
         # Handover: limited by slots, by idle robots and by the queue.
-        # Vans double-parked on the kerb block access to the loading bays.
-        kerb = max(0.0, queue - p.hub_buffer)
-        slots = p.handover_slots * max(0.0, 1.0 - kerb / p.kerb_blocking_scale)
+        # Vans double-parked on the curb block access to the loading bays.
+        curb = max(0.0, queue - p.hub_buffer)
+        slots = p.handover_slots * max(0.0, 1.0 - curb / p.curb_blocking_scale)
         transfer = min(queue, slots * p.parcels_per_slot_min * dt, idle)
         queue -= transfer
         busy += transfer
 
-        rec.append((t, n_c, queue, kerb, busy, delivered, up))
+        rec.append((t, n_c, queue, curb, busy, delivered, up))
     a = np.array(rec)[p.warmup_min:]
     return {
         "demand_per_hour": demand_per_hour,
         "throughput_per_hour": a[:, 5].mean() * 60.0 / dt,
         "courier_accumulation": a[:, 1].mean(),
         "hub_queue": a[:, 2].mean(),
-        "kerb_queue": a[:, 3].mean(),
+        "curb_queue": a[:, 3].mean(),
         "robot_accumulation": a[:, 4].mean(),
         "robots_up": a[:, 6].mean(),
     }

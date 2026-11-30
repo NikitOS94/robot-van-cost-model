@@ -13,8 +13,8 @@ from vrcm.handover import HandoverParams, simulate
 
 CASES = {
     "handover never binds": lambda p: p.no_handover_limit(),
-    "finite handover, no kerb spillback": lambda p: p.no_spillback(),
-    "finite handover with kerb spillback": lambda p: p,
+    "finite handover, no curb spillback": lambda p: p.no_spillback(),
+    "finite handover with curb spillback": lambda p: p,
 }
 
 
@@ -30,7 +30,7 @@ def main():
             r["total_accumulation"] = r["courier_accumulation"] + r["hub_queue"] + r["robot_accumulation"]
             rows.append(r)
     keys = ["case", "demand_per_hour", "throughput_per_hour", "courier_accumulation", "hub_queue",
-            "kerb_queue", "robot_accumulation", "total_accumulation", "robots_up"]
+            "curb_queue", "robot_accumulation", "total_accumulation", "robots_up"]
     with open("results/handover_sweep.csv", "w", newline="") as f:
         w = csv.DictWriter(f, fieldnames=keys)
         w.writeheader()

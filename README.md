@@ -1,5 +1,7 @@
 # Robot–van cost model: when do delivery robots pay off?
 
+> **New (Nov 2026):** a prototype that couples a courier layer and a robot layer through a handover queue, in the spirit of the macroscopic fundamental diagram. See [Prototype extension](#prototype-extension-two-layers-coupled-by-a-handover-queue).
+
 A small, transparent model of a last-mile zone served by vans and sidewalk
 delivery robots. Robots break down and wait for repair, and both robots and
 vans lose time to transport unavailability: road traffic, access delays at
@@ -39,7 +41,7 @@ carry over. The expected up-time within a shift has a closed form
 
 **Transport unavailability.** A robot trip takes 30 minutes at the pilot
 "free-flow" rate. On a real day each trip also loses time to
-* access delays (kerbs, crossings, entrances, lifts),
+* access delays (curbs, crossings, entrances, lifts),
 * waiting to be loaded at the hub or mother van,
 * waiting for the recipient at handover.
 Access and loading delays have a day-level component shared by the whole fleet
@@ -91,7 +93,7 @@ the same delays keeps the vans and buys few or no robots.
 
 The research question this points to is not only "how often do robots fail",
 but "how much of the robot's day is spent waiting, and who controls that time":
-kerb and crossing design, building access, loading at the mother van, and
+curb and crossing design, building access, loading at the mother van, and
 handover rules.
 
 The figure below sweeps failure rate and repair time with all delays switched
@@ -115,7 +117,7 @@ at a hub:
   down at the calibrated pilot rate and slow down as sidewalk accumulation grows;
 * the **handover** is a queue served by a few loading slots, and only when an
   idle working robot is available. When the queue overflows the hub buffer,
-  waiting vans stand on the kerb: they add to the courier layer's accumulation
+  waiting vans stand on the curb: they add to the courier layer's accumulation
   and block access to the loading slots (spillback).
 
 `python run_handover.py` sweeps demand for three cases (under a minute) and
@@ -129,14 +131,14 @@ With illustrative parameters:
   (the robot fleet limit);
 * with four loading slots, throughput is capped at the handover capacity
   (120 parcels/h) even though both the road and the robot fleet could carry more;
-* with kerb spillback, throughput does not just plateau: once demand passes the
-  handover capacity, the kerb queue blocks the slots and slows the courier
+* with curb spillback, throughput does not just plateau: once demand passes the
+  handover capacity, the curb queue blocks the slots and slows the courier
   layer, and delivered parcels fall sharply (110/h at a demand of 130/h, about
   26/h at 150/h). The network-level production curve rises, peaks and collapses.
 
 At the calibrated failure rate breakdowns barely move these curves over one
 shift; the handover, not the vehicles, sets the limit here. This is a
-stylised fluid model: the collapse to near zero comes from treating the kerb
+stylised fluid model: the collapse to near zero comes from treating the curb
 queue as total blocking. The research questions it points to are whether real
 multi-layer delivery networks have well-defined production curves, whether
 handover capacity bounds them, and whether metering flows into the hub

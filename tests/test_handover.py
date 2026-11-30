@@ -15,7 +15,7 @@ def test_handover_capacity_bounds_throughput():
     assert simulate(p.no_handover_limit(), 300)["throughput_per_hour"] > cap + 50
 
 
-def test_kerb_spillback_makes_throughput_fall_past_capacity():
+def test_curb_spillback_makes_throughput_fall_past_capacity():
     p = HandoverParams()
     cap = p.handover_slots * p.parcels_per_slot_min * 60
     assert simulate(p, 200)["throughput_per_hour"] < 0.5 * cap
